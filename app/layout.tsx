@@ -11,7 +11,7 @@ const defaultUrl = process.env.VERCEL_URL
 export const metadata: Metadata = {
   metadataBase: new URL(defaultUrl),
   title: "🎂 Klava 🎉",
-  description: "Grattis!",
+  description: "Grattis, du klarade alla uppgifter!",
 };
 
 const geistSans = Geist({
